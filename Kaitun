@@ -1,0 +1,59 @@
+_G.Settings = {
+    ["Auto_Kaitun"] = true,
+    ["Max_Level"] = true,
+    ["Auto_New_World"] = true,
+    ["Auto_Third_World"] = true,
+    ["Show_FPS"] = true,
+    ["Fast_Attack"] = true,
+    ["Boost_FPS"] = true,
+    ["All_Melee"] = {
+        ["Enable"] = true,
+        ["Get_Superhuman"] = true,
+        ["Get_Death_Step"] = true,
+        ["Get_Sharkman_Karate"] = true,
+        ["Get_Electric_Claw"] = true,
+        ["Get_Dragon_Talon"] = true,
+        ["Get_Godhuman"] = true,
+        ["Mastery_Goal"] = 600
+    },
+    ["All_Swords"] = {
+        ["Enable"] = true,
+        ["Get_Saber"] = true,
+        ["Get_Rengoku"] = true,
+        ["Get_Midnight_Blade"] = true,
+        ["Get_Yama"] = true,
+        ["Get_Tushita"] = true,
+        ["Get_CDK"] = true,
+        ["Get_Shark_Anchor"] = true,
+        ["Get_Dragon_Trident"] = true,
+        ["Get_Hallow_Scythe"] = true,
+        ["Get_Buddy_Sword"] = true,
+        ["Get_Canvander"] = true,
+        ["Get_Spikey_Trident"] = true,
+        ["Mastery_Goal"] = 500
+    },
+    ["All_Guns"] = {
+        ["Enable"] = true,
+        ["Get_Kabucha"] = true,
+        ["Get_Acidum_Rifle"] = true,
+        ["Get_Serpent_Bow"] = true,
+        ["Get_Soul_Guitar"] = true,
+        ["Mastery_Goal"] = 500
+    },
+    ["Race_System"] = {
+        ["Auto_Change_Race"] = true,
+        ["All_Races"] = {"Human", "Mink", "Fishman", "Skypia", "Ghoul", "Cyborg", "Rabbit"},
+        ["Auto_Upgrade_V2"] = true,
+        ["Auto_Upgrade_V3"] = true,
+        ["Auto_Pull_Lever"] = true,
+        ["Auto_Find_Mirage"] = true,
+        ["Auto_Get_Blue_Gear"] = true
+    },
+    ["Misc"] = {
+        ["Auto_Full_Awaken_Fruit"] = true,
+        ["Auto_Collect_Ectoplasm"] = true,
+        ["Auto_Elite_Hunter"] = true,
+        ["Auto_Haki_Color"] = true,
+        ["Auto_Observation_V2"] = true
+    }
+}
